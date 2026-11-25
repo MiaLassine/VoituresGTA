@@ -17,6 +17,35 @@ class Program
 {
     static void Main(string[] args)
     {
-        
+        string[] car = {"Banshee", "Zentorno", "Sultan", "Sanchez", "Buzzard"};
+
+        Console.WriteLine("----------------------------------------------------------------------");
+
+        for (int i = 0; i < car.Length; i++) 
+        {
+            Console.WriteLine((i + 1) + ". " + car[i]);
+        }
+        Console.WriteLine("----------------------------------------------------------------------");
+
+        Console.WriteLine("Veuillez saisir un nombre entre 1 et 5.");
+        Console.WriteLine("----------------------------------------------------------------------");
+        int numberAnswer = Convert.ToInt32(Console.ReadLine());
+        Console.WriteLine("----------------------------------------------------------------------");
+
+        Console.WriteLine("Veuillez saisir un nouveau nom pour " + car[numberAnswer - 1]);
+        Console.WriteLine("----------------------------------------------------------------------");
+        string newCarName = Console.ReadLine();
+        Console.WriteLine("----------------------------------------------------------------------");
+
+        car[numberAnswer - 1] = newCarName;
+
+        for (int i = 0; i < car.Length; i++)
+        {
+            Console.WriteLine((i + 1) + ". " + car[i]);
+        }
+        Console.WriteLine("----------------------------------------------------------------------");
+
+
+
     }
 }
