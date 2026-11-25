@@ -32,7 +32,7 @@ class Program
         int numberAnswer = Convert.ToInt32(Console.ReadLine());
         Console.WriteLine("----------------------------------------------------------------------");
 
-        Console.WriteLine("Veuillez saisir un nouveau nom pour " + car[numberAnswer - 1]);
+        Console.WriteLine("Veuillez saisir un nouveau nom pour " + car[numberAnswer - 1] + ".");
         Console.WriteLine("----------------------------------------------------------------------");
         string newCarName = Console.ReadLine();
         Console.WriteLine("----------------------------------------------------------------------");
@@ -44,8 +44,5 @@ class Program
             Console.WriteLine((i + 1) + ". " + car[i]);
         }
         Console.WriteLine("----------------------------------------------------------------------");
-
-
-
     }
 }
