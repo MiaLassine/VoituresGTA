@@ -1,4 +1,8 @@
-﻿namespace VoituresGTA;
+﻿//Programme : Voitures GTA
+//Creator : Mia Lassine 107B
+//Date : 25/11/2026
+
+namespace VoituresGTA;
 /*
     CONSIGNES
     1. Déclarer un tableau contenant cinq véhicules :
